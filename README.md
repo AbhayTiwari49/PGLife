@@ -17,9 +17,3 @@ A full-stack web application for finding and exploring Paying Guest (PG) accommo
 - **Backend:** PHP
 - **Database:** MySQL (via XAMPP)
 
-## How to Run Locally
-
-1. **Clone the repository** into your XAMPP `htdocs` folder:
-   ```bash
-   cd C:\xampp\htdocs
-   git clone [https://github.com/AbhayTiwari49/PGLife.git](https://github.com/AbhayTiwari49/PGLife.git)
